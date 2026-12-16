@@ -1,0 +1,67 @@
+# Milk & Minutes MCP Servers
+
+> Official Model Context Protocol (MCP) servers from Milk & Minutes (Cardin LLC): a free zero-auth infant feeding and breast milk storage calculator server, plus an OAuth 2.1 personal feeding log connector for ChatGPT and Claude.
+
+## Endpoints & Registry Identities
+
+- Public Calculators MCP (`com.milkandminutes/calculators`, v1.1.0): https://milkandminutes.com/api/mcp
+  - Transport: Streamable HTTP (`2025-11-25`, `2025-06-18`, `2025-03-26`, `2024-11-05`)
+  - Auth: None (zero-auth, CORS-enabled)
+  - Server Card: https://milkandminutes.com/.well-known/mcp/server-card.json
+  - AI Catalog: https://milkandminutes.com/.well-known/ai-catalog.json
+  - REST API Catalog: https://milkandminutes.com/api/tools
+  - Glama Connector: https://glama.ai/mcp/connectors/com.milkandminutes/calculators
+- Personal Family Log MCP (`com.milkandminutes/family`, v1.0.0): https://parentingsuite-cardin.web.app/mcp
+  - Transport: Streamable HTTP
+  - Auth: OAuth 2.1 + PKCE (`S256`) + Dynamic Client Registration (ChatGPT & Claude Connectors)
+  - Protected Resource Metadata: https://parentingsuite-cardin.web.app/.well-known/oauth-protected-resource
+  - Authorization Server Metadata: https://parentingsuite-cardin.web.app/.well-known/oauth-authorization-server
+
+## Public Calculators MCP Tools (5)
+
+- `milk_storage_lookup`: Compares elapsed storage time for fresh, thawed, or leftover breast milk and unused prepared formula against published CDC storage windows (timing alone cannot establish safety). Web: https://milkandminutes.com/tools/milk-storage-calculator
+- `baby_feeding_amounts`: Estimates typical per-feed and daily formula or expressed breast milk amounts (0-12 months) based on AAP feeding guidance and published breast milk intake research. Web: https://milkandminutes.com/tools/baby-feeding-calculator
+- `breast_milk_stash_runway`: Calculates frozen breast milk stash runway in days, weeks, and months, oz/ml conversions, bag counts, optional 30-day growth projection, and CDC freezer rotation windows. Web: https://milkandminutes.com/tools/breast-milk-stash-calculator
+- `pumping_schedule_builder`: Generates illustrative example pumping timetables (not prescribed schedules) for exclusive pumping, returning to work, building a stash, or power pumping, informed by CDC and general lactation guidance. Web: https://milkandminutes.com/tools/pumping-schedule-generator
+- `wake_windows_lookup`: Returns editorial infant sleep planning estimates for age-based wake windows (0-36 months), typical naps, 24-hour sleep ranges, and projected next sleep window clock times (not validated pediatric cutoffs). Web: https://milkandminutes.com/tools/wake-windows-calculator
+
+## Public Calculators MCP Resources (5, `application/json`)
+
+- `milkandminutes://reference/cdc-milk-storage-chart`
+- `milkandminutes://reference/aap-feeding-amounts-chart`
+- `milkandminutes://reference/freezer-stash-runway-chart`
+- `milkandminutes://reference/pumping-schedule-examples`
+- `milkandminutes://reference/wake-windows-chart`
+
+## Public Calculators MCP Prompts (5)
+
+- `check-milk-storage`
+- `estimate-baby-feeding`
+- `calculate-freezer-stash`
+- `plan-pumping-schedule`
+- `find-next-nap-window`
+
+## Personal Family Log MCP Tools (7) & MCP Apps Cards (3)
+
+- `list_children`: Read-only child discovery returning opaque `childRef`, first-name label, and age text.
+- `get_last_feed`: Read-only summary of the most recent completed feed.
+- `get_next_feed_prediction`: Read-only next-feed estimate with plain-language confidence label.
+- `get_stash_status`: Read-only stored-milk totals and use-soon bags (renders `StashStatusCard`; Freezer inventory with Pro for individual milk bags).
+- `get_daily_summary`: Read-only live day-at-a-glance feeding and care-domain summary (renders `DailySummaryCard`).
+- `analyze_logs`: Read-only compact pattern digest across selected categories (7-day Free; extended ranges with Pro).
+- `generate_report`: Pro-only transient private PDF/CSV export delivered via a 1-hour signed download URL in `_meta` with 24-hour asynchronous lifecycle cleanup (renders `ExportCard`; source records stay untouched).
+
+## Documentation & Links
+
+- Setup Guide: https://milkandminutes.com/ai-assistant
+- Autonomous Agent Setup: ./llms-install.md
+- Public Calculators Manifest: ./server.json
+- Personal Family Log Manifest: ./servers/family/server.json
+- Stdio Bridge Package: ./packages/calculators-stdio/
+- Privacy Policy: https://milkandminutes.com/privacy-policy
+- Terms of Service: https://milkandminutes.com/terms-of-service
+- Support: https://milkandminutes.com/support
+
+## Medical Disclaimer
+
+General educational guidance and informational summaries of personal records only — not medical advice. Consult a pediatrician, lactation consultant, or qualified healthcare clinician for individualized care.

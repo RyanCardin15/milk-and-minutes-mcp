@@ -1,0 +1,35 @@
+{
+  "name": "milk-and-minutes-calculators",
+  "displayName": "Milk & Minutes Calculators",
+  "version": "1.1.0",
+  "description": "Free zero-auth MCP server for CDC breast milk storage windows, AAP baby feeding amounts, freezer stash runway, illustrative pumping timetables, and wake-window planning estimates.",
+  "author": {
+    "name": "Cardin LLC",
+    "email": "support@milkandminutes.com",
+    "url": "https://milkandminutes.com"
+  },
+  "homepage": "https://milkandminutes.com/ai-assistant",
+  "repository": "https://github.com/RyanCardin15/milk-and-minutes-mcp",
+  "license": "MIT",
+  "logo": "assets/icon-512.png",
+  "category": "productivity",
+  "keywords": [
+    "mcp",
+    "baby-feeding",
+    "breast-milk-storage",
+    "cdc-guidelines",
+    "aap-feeding",
+    "freezer-stash",
+    "pumping-schedule",
+    "wake-windows",
+    "parenting"
+  ],
+  "tags": [
+    "mcp",
+    "calculators",
+    "parenting",
+    "health",
+    "remote"
+  ],
+  "mcpServers": "./.cursor-plugin/mcp.json"
+}

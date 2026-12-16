@@ -1,0 +1,91 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.milkandminutes/calculators",
+  "title": "Milk & Minutes Baby Feeding & Milk Storage Calculators",
+  "description": "Free CDC milk storage, AAP baby feeding, freezer stash, pumping & wake-window calculators.",
+  "version": "1.1.0",
+  "websiteUrl": "https://milkandminutes.com/ai-assistant",
+  "icons": [
+    {
+      "src": "https://milkandminutes.com/mcp-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ],
+      "theme": "light"
+    },
+    {
+      "src": "https://milkandminutes.com/mcp-icon-dark.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ],
+      "theme": "dark"
+    },
+    {
+      "src": "https://milkandminutes.com/apple-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    },
+    {
+      "src": "https://milkandminutes.com/icon-light-32x32.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "32x32"
+      ],
+      "theme": "light"
+    },
+    {
+      "src": "https://milkandminutes.com/icon-dark-32x32.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "32x32"
+      ],
+      "theme": "dark"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/RyanCardin15/milk-and-minutes-mcp",
+    "source": "github",
+    "id": "1499556279"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://milkandminutes.com/api/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "publisher": "Cardin LLC",
+      "category": "Lifestyle & Parenting",
+      "authentication": "none",
+      "protocolVersion": "2025-11-25",
+      "capabilities": {
+        "tools": 5,
+        "resources": 5,
+        "prompts": 5
+      },
+      "documentationUrl": "https://milkandminutes.com/ai-assistant",
+      "restCatalogUrl": "https://milkandminutes.com/api/tools",
+      "serverCardUrl": "https://milkandminutes.com/.well-known/mcp/server-card.json",
+      "privacyPolicyUrl": "https://milkandminutes.com/privacy-policy",
+      "termsUrl": "https://milkandminutes.com/terms-of-service",
+      "supportUrl": "https://milkandminutes.com/support",
+      "attribution": "CDC milk storage windows, AAP feeding guidance, published expressed breast milk intake ranges, illustrative pumping timetables, and editorial wake-window planning estimates.",
+      "disclaimer": "General educational guidance only — not medical advice.",
+      "keywords": [
+        "baby-feeding",
+        "breast-milk-storage",
+        "cdc-guidelines",
+        "aap-feeding",
+        "freezer-stash",
+        "pumping-schedule",
+        "wake-windows",
+        "parenting"
+      ]
+    }
+  }
+}

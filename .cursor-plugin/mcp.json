@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "milk-and-minutes-calculators": {
+      "url": "https://milkandminutes.com/api/mcp"
+    }
+  }
+}

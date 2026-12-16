@@ -1,0 +1,11 @@
+{
+  "name": "milk-and-minutes-calculators",
+  "version": "1.1.0",
+  "description": "Free baby feeding (AAP), breast milk storage (CDC), freezer stash runway, pumping timetable, and wake-window calculators via Milk & Minutes MCP.",
+  "mcpServers": {
+    "milk-and-minutes-calculators": {
+      "httpUrl": "https://milkandminutes.com/api/mcp",
+      "description": "Zero-auth Streamable HTTP MCP server providing 5 deterministic infant feeding, milk storage, stash runway, pumping timetable, and wake-window calculators plus 5 reference resources and 5 prompts."
+    }
+  }
+}

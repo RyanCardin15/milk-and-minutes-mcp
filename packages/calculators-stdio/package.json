@@ -1,0 +1,47 @@
+{
+  "name": "milk-and-minutes-mcp",
+  "version": "1.1.0",
+  "mcpName": "com.milkandminutes/calculators",
+  "description": "Zero-dependency stdio MCP bridge for Milk & Minutes Public Calculators (CDC milk storage, AAP feeding amounts, freezer stash runway, pumping timetables, and wake windows).",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "milk-and-minutes-mcp": "./bin/cli.mjs"
+  },
+  "main": "./src/bridge.mjs",
+  "exports": {
+    ".": "./src/bridge.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/"
+  ],
+  "scripts": {
+    "start": "node ./bin/cli.mjs",
+    "test": "node --test ./test/*.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RyanCardin15/milk-and-minutes-mcp.git",
+    "directory": "packages/calculators-stdio"
+  },
+  "homepage": "https://milkandminutes.com/ai-assistant",
+  "bugs": {
+    "url": "https://github.com/RyanCardin15/milk-and-minutes-mcp/issues"
+  },
+  "author": "Cardin LLC <support@milkandminutes.com> (https://milkandminutes.com)",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "milk-and-minutes",
+    "baby-feeding",
+    "breast-milk-storage",
+    "freezer-stash",
+    "pumping",
+    "wake-windows",
+    "stdio"
+  ]
+}
